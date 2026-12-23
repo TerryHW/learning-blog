@@ -42,7 +42,11 @@ export default defineConfig({
             { text: 'Git 常用命令速查', link: '/notes/git-basics' },
             { text: 'Python 虚拟环境', link: '/notes/python-virtualenv' },
             { text: 'Markdown 写作语法', link: '/notes/markdown-syntax' },
-			{ text: 'MySQL使用参考手册', link:'/notes/MySQL使用参考手册'}
+			{ text: 'MySQL使用参考手册', link:'/notes/MySQL使用参考手册'},
+			{ text: 'xlwings模块使用手册', link:'/notes/xlwings_CSV_XLSX_XLSM_使用手册'},
+			{ text: '编程书籍汇总', link:'/notes/free-programming-books-zh'},
+			{ text: 'Python-GUI多线程开发参考手册', link:'/notes/Python-GUI多线程开发参考手册'},
+			{ text: 'Tkinter模块多线程编程参考', link:'/notes/Tkinter-Multithreading-Guide'}
           ]
         }
       ],
